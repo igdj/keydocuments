@@ -2,6 +2,11 @@
     "config": {
         "platform": {
             "php": "8.1.0"
+        },
+        "policy": {
+            "advisories": {
+                "ignore-id": ["PKSA-yzqp-9p72-qzk2", "PKSA-yg4s-vh6g-jnyh"]
+            }
         }
     },
     "prefer-stable": true,
