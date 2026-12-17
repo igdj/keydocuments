@@ -50,7 +50,9 @@ extends \TeiEditionBundle\Controller\BaseController
         ],
         'object-history' => [
             'name' => 'Object (hi)stories',
-            'published' => false,
+        ],
+        'hamburg-jerusalem' => [
+            'name' => 'Between Hamburg and Jerusalem – Archival Excursions',
         ],
         /*
         'preview' => [
