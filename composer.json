@@ -1,13 +1,14 @@
 {
     "config": {
         "platform": {
-            "php": "8.1.0"
+            "php": "8.2.0"
         },
         "policy": {
             "advisories": {
                 "ignore-id": [
                     "PKSA-yzqp-9p72-qzk2", "PKSA-yg4s-vh6g-jnyh",
-                    "PKSA-q25n-5mw6-kn7b", "PKSA-ybnc-wbff-gtp5"
+                    "PKSA-q25n-5mw6-kn7b", "PKSA-ybnc-wbff-gtp5",
+                    "PKSA-drj8-zmg7-q2hs", "PKSA-q5t3-8g8c-p7t9", "PKSA-vkg8-98zx-4wms"
                 ]
             }
         }
@@ -61,7 +62,7 @@
         }
     ],
     "require": {
-        "php": "^8.1",
+        "php": ">=8.2.0",
         "ext-ctype": "*",
         "ext-iconv": "*",
         "ext-intl": "*",
